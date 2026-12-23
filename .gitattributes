@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Composer downloads the package without these
+/.gitattributes   export-ignore
+/.github          export-ignore
+/.gitignore       export-ignore
+/phpstan.neon     export-ignore
+/phpunit.xml.dist export-ignore
+/tests            export-ignore

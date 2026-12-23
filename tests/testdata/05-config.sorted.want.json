@@ -1,0 +1,12 @@
+{
+    "flags": [],
+    "hosts": ["a.example.com", "b.example.com", "c.example.com"],
+    "labels": { "tier": "edge" },
+    "limits": { "cpu": "500m", "mem": "512Mi" },
+    "replicas": 3,
+    "service": {
+        "name": "gateway",
+        "port": 8080,
+        "tls": { "ciphers": ["TLS_AES_128_GCM_SHA256", "TLS_AES_256_GCM_SHA384"], "enabled": true }
+    }
+}

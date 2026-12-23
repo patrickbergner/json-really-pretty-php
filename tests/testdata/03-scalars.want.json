@@ -1,0 +1,13 @@
+{
+    "empty_obj": {},
+    "empty_arr": [],
+    "big": 123456789012345678901234567890,
+    "float": 1.0,
+    "exp": 1e-7,
+    "t": true,
+    "f": false,
+    "n": null,
+    "html": "a<b>&c",
+    "uni": "grüß",
+    "esc": "tab\there"
+}

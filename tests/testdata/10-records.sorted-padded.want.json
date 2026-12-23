@@ -1,0 +1,5 @@
+[
+    { "active": true, "id": 1, "name": "alpha", "scores": [ 10, 20, 30 ] },
+    { "active": false, "id": 2, "name": "beta", "scores": [] },
+    { "active": null, "id": 3, "name": "gamma", "scores": [ 7 ] }
+]

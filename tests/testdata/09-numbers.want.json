@@ -1,0 +1,1 @@
+{ "zero": 0, "neg_zero": -0, "neg_zero_float": -0.0, "int": 42, "negative": -17, "one_point_zero": 1.0, "trailing_zeros": 1.500, "exp_upper": 1E+2, "exp_lower": 1e-7, "exp_plain": 2e3, "exp_zero": 0e0, "big_int": 123456789012345678901234567890, "tiny": 1e-300, "huge": 1e308, "long_fraction": 0.12345678901234567890, "beyond_double": 9007199254740993, "mixed": [1, 2.0, 3e0] }

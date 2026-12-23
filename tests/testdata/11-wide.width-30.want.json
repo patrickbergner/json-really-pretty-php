@@ -1,0 +1,16 @@
+{
+    "anchor": {},
+    "short": [1, 2],
+    "medium": [
+        "aaa",
+        "bbb",
+        "ccc"
+    ],
+    "long": [
+        "aaaaaaaaaa",
+        "bbbbbbbbbb",
+        "cccccccccc",
+        "dddddddddd"
+    ],
+    "text": "a string that is far too long to fit inside any reasonable width limit at all"
+}

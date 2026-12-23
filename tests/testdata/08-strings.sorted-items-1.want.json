@@ -1,0 +1,20 @@
+{
+    "": "empty key",
+    "backslash": "C:\\Users\\tmp",
+    "backspace_formfeed": "\b\f",
+    "cjk": "日本語のテキスト",
+    "control": "\u0001\u001f",
+    "emoji": "🎉 party 🎊",
+    "empty": "",
+    "html": "<a href=\"x\">&amp;</a>",
+    "key with spaces": "ok",
+    "latin": "grüß gott — ünïcødé",
+    "line_separator": "a\u2028b\u2029c",
+    "newline_return_tab": "\n\r\t",
+    "nul": "a\u0000b",
+    "only_spaces": "   ",
+    "quote": "he said \"hi\"",
+    "solidus": "a/b",
+    "surrogate_pair": "😀",
+    "ключ": "cyrillic key"
+}
